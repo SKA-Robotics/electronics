@@ -117,6 +117,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=IHNRJURV
 
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Zasilacz\Design Rule Check - ZasilaczPCB.html
+DItemRevisionGUID=
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
